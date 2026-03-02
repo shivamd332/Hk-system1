@@ -19,7 +19,7 @@ export default function Check() {
   }, []);
 
   return (
-    <section className="bg-black mt-15 w-full border-t border-white">
+    <section className="bg-black my-15 w-full border-t border-white">
       <div className="border-r border-white md:mr-5 lg:mr-10">
         <div className="border-l border-white md:ml-5 lg:ml-10 bg-[#4D4D4D]">
           <div className="text-center text-white font-bold py-3 border-b border-white md:-mx-5 lg:-mx-10 text-lg md:text-2xl lg:text-3xl">

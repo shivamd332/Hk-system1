@@ -4,7 +4,7 @@ import woman from "../assets/shivam/woman.png";
 
 export default function Contact() {
   return (
-    <section className="bg-black w-full my-15 border-y border-white text-white">
+    <section className="bg-black w-full mb-15 border-y border-white text-white">
       <div className="bg-[#4D4D4D] md:mx-5 lg:mx-10 border border-white relative">
         <div className="relative text-center py-4 border-b border-white md:-mx-5 lg:-mx-10">
           <h2 className="text-lg md:text-2xl lg:text-3xl font-semibold">
